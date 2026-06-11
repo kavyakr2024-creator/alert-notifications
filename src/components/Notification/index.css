@@ -1,0 +1,21 @@
+/* Write your CSS here */
+.notification-card {
+  width: 80%;
+  border: 1px solid #e5e5e5;
+  padding: 20px;
+  margin-bottom: 20px;
+
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+}
+
+.notification-content {
+  display: flex;
+  align-items: flex-start;
+}
+
+.close-icon {
+  font-size: 20px;
+  cursor: pointer;
+}
